@@ -1,0 +1,13 @@
+{
+  "name": "checkout-w3w",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "shopify app build --filter checkout-w3w"
+  },
+  "dependencies": {
+    "@shopify/checkout-ui-extensions": "^2026.1.0",
+    "@shopify/checkout-ui-extensions-react": "^2026.1.0",
+    "preact": "^10.26.9"
+  }
+}

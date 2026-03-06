@@ -1,0 +1,17 @@
+api_version = "2026-01"
+
+[[extensions]]
+name = "what3words Address Field"
+handle = "checkout-w3w"
+type = "ui_extension"
+
+  [extensions.capabilities]
+  network_access = true
+
+  [[extensions.targeting]]
+  module = "./src/Extension.tsx"
+  target = "purchase.checkout.block.render"
+
+  [[extensions.metafields]]
+  namespace = "$app"
+  key = "what3words_address"
